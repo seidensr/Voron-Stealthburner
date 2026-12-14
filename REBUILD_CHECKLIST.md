@@ -6,8 +6,8 @@ Drucker: FYSETC Voron 2.4 R2 Pro (direct drive, ECAS04, Z-Tap - kein Hall-Mount,
 ## Druckteile - alle neu drucken (nichts wiederverwenden)
 
 ### Printhead - E3D Revo Voron High Flow X
-- [ ] [`stealthburner_printhead_revo_voron_front.stl`](https://raw.githubusercontent.com/seidensr/Voron-Stealthburner/r2-stealthburner-fystec-voron2.4r2pro/STLs/Stealthburner/Printheads/revo_voron/stealthburner_printhead_revo_voron_front.stl)
-- [ ] [`stealthburner_printhead_revo_voron_rear_cw2.stl`](https://raw.githubusercontent.com/seidensr/Voron-Stealthburner/r2-stealthburner-fystec-voron2.4r2pro/STLs/Stealthburner/Printheads/revo_voron/stealthburner_printhead_revo_voron_rear_cw2.stl)
+- [x] [`stealthburner_printhead_revo_voron_front.stl`](https://raw.githubusercontent.com/seidensr/Voron-Stealthburner/r2-stealthburner-fystec-voron2.4r2pro/STLs/Stealthburner/Printheads/revo_voron/stealthburner_printhead_revo_voron_front.stl)
+- [x] [`stealthburner_printhead_revo_voron_rear_cw2.stl`](https://raw.githubusercontent.com/seidensr/Voron-Stealthburner/r2-stealthburner-fystec-voron2.4r2pro/STLs/Stealthburner/Printheads/revo_voron/stealthburner_printhead_revo_voron_rear_cw2.stl)
 
 ### Stealthburner-Basis
 - [ ] [`[a]_stealthburner_main_body.stl`](https://raw.githubusercontent.com/seidensr/Voron-Stealthburner/r2-stealthburner-fystec-voron2.4r2pro/STLs/Stealthburner/[a]_stealthburner_main_body.stl)
