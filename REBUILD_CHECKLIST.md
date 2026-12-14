@@ -32,23 +32,23 @@ Drucker: FYSETC Voron 2.4 R2 Pro (direct drive, ECAS04, Z-Tap – kein Hall-Moun
 - [ ] `Chain_Anchor_3_Hole_X.STL` (`STLs/Gantry/AB_Drive_Units/Rear_Umbilical/`)
 
 ### Nicht benötigt
-- [ ] ❌ Hall-Mounts (`[a]_hall_effect_bracket.stl`, `[a]_hall_effect_bracket_diy.stl`) – Z-Tap statt Hall
-- [ ] ❌ ADXL345-Mounts + `sb_adxl_washer_x2.stl` – kein Akzelerometer
-- [ ] ❌ `main_body_collet.stl` – ersetzt durch `main_body_ecas04.stl`
-- [ ] ❌ Rear-Umbilical-Beine (`front_cover.STL`, `rear_mounting.STL`) – nur Chain-Anchor übernehmen
-- [ ] ❌ Schutzhülle/`light_weight_cable_door_for_pcb.stl` (KNOMI-Variante, obsolet)
+- ❌ Hall-Mounts (`[a]_hall_effect_bracket.stl`, `[a]_hall_effect_bracket_diy.stl`) – Z-Tap statt Hall
+- ❌ ADXL345-Mounts + `sb_adxl_washer_x2.stl` – kein Akzelerometer
+- ❌ `main_body_collet.stl` – ersetzt durch `main_body_ecas04.stl`
+- ❌ Rear-Umbilical-Beine (`front_cover.STL`, `rear_mounting.STL`) – nur Chain-Anchor übernehmen
+- ❌ Schutzhülle/`light_weight_cable_door_for_pcb.stl` (KNOMI-Variante, obsolet)
 
 ### Optional
 - [ ] `SB_5015_Cutting_Tool_A.stl` / `SB_5015_Cutting_Tool_B.stl` – zum Herausziehen des 5015-Heatsets
 
 ## Montage-/Druckhinweise
-- [ ] Alle Teile aus diesem Repo drucken (keine wiederverwendeten Originalteile)
-- [ ] Clockwork2.5 (CW2.5) – **nicht** Clockwork2 (cw1/cw2-Teile aus dem alten Stand)
-- [ ] Nomenklatur prüfen: `[a]` = accent, `[o]` = opaque, `[c]` = clear
-- [ ] 3-Loch-Chain-Anchor (X-Achse) verwenden – **nicht** die 2-Loch-Variante
-- [ ] Z-Tap statt Hall: ❌ Hall-Mount, ❌ ADXL345-Mounts, ❌ washer weglassen
-- [ ] Manual PDF aus `Manual/Assembly_Manual_SB.pdf` zur Kontrolle der Montageschritte
-- [ ] LED-Chain: 3 Pixel, GRBW – `Firmware/stealthburner_leds.cfg` entsprechend einrichten
+- Alle Teile aus diesem Repo drucken (keine wiederverwendeten Originalteile)
+- Clockwork2.5 (CW2.5) – **nicht** Clockwork2 (cw1/cw2-Teile aus dem alten Stand)
+- Nomenklatur prüfen: `[a]` = accent, `[o]` = opaque, `[c]` = clear
+- 3-Loch-Chain-Anchor (X-Achse) verwenden – **nicht** die 2-Loch-Variante
+- Z-Tap statt Hall: ❌ Hall-Mount, ❌ ADXL345-Mounts, ❌ washer weglassen
+- Manual PDF aus `Manual/Assembly_Manual_SB.pdf` zur Kontrolle der Montageschritte
+- LED-Chain: 3 Pixel, GRBW – `Firmware/stealthburner_leds.cfg` entsprechend einrichten
 
 ## Hinweise / Offene Punkte
 - Legende für `Chain_Anchor_3_Hole_X.STL` aus dem Fork (nicht aus diesem Stealthburner-Repo)
